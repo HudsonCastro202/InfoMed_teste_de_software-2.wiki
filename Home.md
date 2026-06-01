@@ -10,3 +10,4 @@ Sistema mobile para gerenciamento de informações médicas, exames, medicamento
 - [[Histórias de Usuário]]
 - [[Requisitos]]
 - [[Critérios de Aceitação]]
+- [[Plano de Qualidade]]
