@@ -15,3 +15,18 @@
 | F13 | Exames | Data inválida aceita | Dados incorretos | Validação inadequada | 6 | 4 | 4 | 96 | Teste de borda |
 | F14 | Medicamentos | Horário inválido aceito | Lembretes incorretos | Falha de validação | 6 | 4 | 4 | 96 | Teste de borda |
 | F15 | Compartilhamento | Compartilhamento indevido | Vazamento de dados | Controle inadequado | 10 | 2 | 5 | 100 | Teste de autorização |
+
+## Matriz FMEA
+
+### Classificação dos Riscos
+
+| Severidade \ Ocorrência | Baixa (1-3) | Média (4-6) | Alta (7-10) |
+|-------------------------|-------------|-------------|-------------|
+| Alta (7-10) | F2, F4, F6, F7, F10, F15 | F1, F3, F5, F12 | - |
+| Média (4-6) | F9, F13, F14 | F8 | - |
+| Baixa (1-3) | - | - | - |
+
+**Legenda:**
+- Baixo risco: RPN < 80
+- Médio risco: RPN entre 80 e 100
+- Alto risco: RPN > 100
