@@ -1,10 +1,19 @@
 # Plano de Qualidade
 
 ## Introdução
-
 Este Plano de Qualidade define os critérios, métricas e métodos utilizados para avaliar a qualidade do aplicativo InfoMed. O plano é baseado no modelo de qualidade ISO/IEC 25010, considerando as características mais relevantes para um sistema de gerenciamento de informações de saúde.
 
-## Atributos de Qualidade Relevantes
+## Índice Pretendido dos Atributos de Qualidade
+
+| Atributo (ISO/IEC 25010) | Índice Pretendido |
+|--------------------------|------------------|
+| Adequação Funcional | ≥ 95% dos requisitos aprovados |
+| Usabilidade | ≥ 80% dos usuários concluindo tarefas sem auxílio |
+| Confiabilidade | ≤ 5% de falhas críticas |
+| Segurança | 100% das funcionalidades restritas protegidas |
+| Manutenibilidade | 100% das funcionalidades documentadas |
+
+## Atributos de Qualidade Relevantes (ISO/IEC 25010)
 
 ### 1. Adequação Funcional
 
@@ -100,7 +109,6 @@ A validação da qualidade será realizada por meio de:
 
 * GitHub
 * GitHub Wiki
-* Android Studio
 * Firebase
 * Testes manuais
 * Planilhas de acompanhamento
