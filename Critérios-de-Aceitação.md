@@ -4,103 +4,112 @@
 
 Feature: Cadastro de usuário
 
-Scenario: Cadastro realizado com sucesso
+Cenário: Cadastro realizado com sucesso
 
-Given que o usuário está na tela de cadastro
+Dado que o usuário está na tela de cadastro
 
-When preencher todos os campos obrigatórios corretamente
+Quando preencher todos os campos obrigatórios corretamente
 
-And clicar em "Cadastrar"
+E clicar em "Cadastrar"
 
-Then a conta deverá ser criada com sucesso
+Então a conta deverá ser criada com sucesso
 
+---
 
 ## RF02 - Login
 
 Feature: Login
 
-Scenario: Login válido
+Cenário: Login válido
 
-Given que o usuário possui cadastro
+Dado que o usuário possui cadastro
 
-When informar e-mail e senha válidos
+Quando informar e-mail e senha válidos
 
-Then deverá acessar o sistema
+Então deverá acessar o sistema
 
+---
 
 ## RF03 - Cadastro de Exame
 
 Feature: Cadastro de exame
 
-Scenario: Cadastro realizado
+Cenário: Cadastro de exame realizado
 
-Given que o usuário está autenticado
+Dado que o usuário está autenticado
 
-When informar os dados do exame
+Quando informar os dados válidos do exame
 
-Then o exame deverá ser salvo
+Então o exame deverá ser salvo no sistema
 
+---
 
 ## RF04 - Consulta de Exames
 
 Feature: Consulta de exames
 
-Scenario: Consulta realizada
+Cenário: Consulta realizada
 
-Given que existem exames cadastrados
+Dado que existem exames cadastrados
 
-When o usuário acessar a lista de exames
+Quando acessar o histórico de exames
 
-Then os exames deverão ser exibidos
+Então o sistema deverá exibir os exames registrados
 
+---
 
 ## RF05 - Cadastro de Medicamentos
 
-Feature: Cadastro de medicamento
+Feature: Cadastro de medicamentos
 
-Scenario: Cadastro realizado
+Cenário: Cadastro realizado
 
-Given que o usuário está autenticado
+Dado que o usuário está autenticado
 
-When informar os dados do medicamento
+Quando informar os dados válidos do medicamento
 
-Then o medicamento deverá ser salvo
+Então o medicamento deverá ser salvo
 
+---
 
-## RF06 - Lembretes
+## RF06 - Geração de Lembretes
 
 Feature: Lembretes
 
-Scenario: Criação de lembrete
+Cenário: Criação de lembrete
 
-Given que existe um exame ou medicamento cadastrado
+Dado que existe um medicamento cadastrado
 
-When o usuário definir um lembrete
+Quando configurar um lembrete
 
-Then o sistema deverá armazenar o lembrete
+Então o sistema deverá gerar a notificação no horário definido
 
+---
 
-## RF07 - Compartilhamento
+## RF07 - Compartilhamento de Informações
 
 Feature: Compartilhamento
 
-Scenario: Compartilhamento autorizado
+Cenário: Compartilhamento autorizado
 
-Given que o usuário possui informações cadastradas
+Dado que o usuário está autenticado
 
-When selecionar compartilhar
+E autorizou o compartilhamento
 
-Then as informações deverão ser disponibilizadas
+Quando selecionar uma informação médica
 
+Então o sistema deverá compartilhar os dados escolhidos
+
+---
 
 ## RF08 - Edição de Perfil
 
 Feature: Edição de perfil
 
-Scenario: Alteração de dados
+Cenário: Alteração de dados
 
-Given que o usuário está autenticado
+Dado que o usuário está autenticado
 
-When alterar suas informações
+Quando alterar seus dados pessoais
 
-Then os dados deverão ser atualizados
+Então o sistema deverá salvar as alterações realizadas
