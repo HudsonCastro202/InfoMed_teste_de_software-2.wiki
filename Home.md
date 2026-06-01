@@ -4,8 +4,9 @@ Sistema mobile para gerenciamento de informações médicas, exames, medicamento
 
 ## Páginas
 
-- Objetivo Geral
-- Objetivos Específicos
-- Regras de Negócio
-- Histórias de Usuário
-- Requisitos
+- [[Objetivo Geral]]
+- [[Objetivos Específicos]]
+- [[Regras de Negócio]]
+- [[Histórias de Usuário]]
+- [[Requisitos]]
+- [[Critérios de Aceitação]]
