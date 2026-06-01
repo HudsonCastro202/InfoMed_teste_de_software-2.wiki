@@ -15,6 +15,16 @@
 | F13 | Exames | Data inválida aceita | Dados incorretos | Validação inadequada | 6 | 4 | 4 | 96 | Teste de borda |
 | F14 | Medicamentos | Horário inválido aceito | Lembretes incorretos | Falha de validação | 6 | 4 | 4 | 96 | Teste de borda |
 | F15 | Compartilhamento | Compartilhamento indevido | Vazamento de dados | Controle inadequado | 10 | 2 | 5 | 100 | Teste de autorização |
+| F16 | Sessão | Sessão expira incorretamente | Usuário desconectado indevidamente | Erro de sessão | 7 | 3 | 4 | 84 | Teste de sessão |
+| F17 | Sincronização | Dados não sincronizam | Informações divergentes | Falha de sincronização | 8 | 3 | 4 | 96 | Teste de sincronização |
+| F18 | Interface | Tela trava ao carregar | Usuário não consegue utilizar função | Erro de carregamento | 8 | 3 | 4 | 96 | Teste de desempenho |
+| F19 | Cadastro | Campos aceitam valores vazios | Dados inconsistentes | Falha de validação | 7 | 4 | 3 | 84 | Teste de validação |
+| F20 | Exames | Data inválida aceita | Registro incorreto | Falha de validação | 6 | 4 | 4 | 96 | Teste de borda |
+| F21 | Medicamentos | Horário inválido aceito | Lembretes incorretos | Falha de validação | 6 | 4 | 4 | 96 | Teste de borda |
+| F22 | Histórico | Histórico incompleto | Perda de informações | Falha de consulta | 8 | 3 | 4 | 96 | Teste de histórico |
+| F23 | Upload | Upload de documento falha | Documento não armazenado | Falha de envio | 7 | 4 | 4 | 112 | Teste de upload |
+| F24 | Exames | Erro ao abrir exame | Usuário não visualiza exame | Falha de carregamento | 7 | 3 | 4 | 84 | Teste de visualização |
+| F25 | Atualização | Perda de dados após atualização | Informações removidas | Falha de persistência | 9 | 2 | 5 | 90 | Teste de persistência |
 
 ## Matriz FMEA
 
